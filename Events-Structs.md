@@ -1,4 +1,3 @@
-# Events Structs
 
 ## Events IDs
 
