@@ -1,0 +1,50 @@
+<details>
+<summary><a href="home">CatBpf Wiki</a></summary>
+<ul>
+<li> [[ Features | home#Features ]]</li>
+<li> [[ How it works | home#How-it-works ]]</li>
+</ul>
+</details>
+
+<details>
+<summary><a href="Getting-Started">Getting Started</a></summary>
+<ul>
+<li> [[ Requirements | Getting-Started#Requirements ]]</li>
+<li> [[ Installation | Getting-Started#Installation ]]</li>
+</ul>
+</details>
+
+<details>
+<summary><a href="How-to-use">How to use</a></summary>
+<ul>
+<li> [[ Trace a new process by command | How-to-Use#Trace-a-new-process-by-command ]]</li>
+<li> [[ Trace a currently running process | How-to-Use#Trace-a-currently-running-process ]]</li>
+<li> [[ Trace events from specific locations | How-to-Use#Trace-events-from-specific-locations ]]</li>
+<li> [[ Trace events and print statistics | How-to-Use#Trace-events-and-print-statistics ]]</li>
+</ul>
+</details>
+
+
+<details>
+<summary><a href="Events-Format">Events Format</a></summary>
+<ul>
+  <details>
+    <summary><a href="Events-Format#Events-Structs">Events Structs</a></summary>
+    <ul>
+      <li> [[ Events IDs | Events-Format#Events-IDs ]] </li>
+      <li> [[ Common fields | Events-Format#Common-fields ]] </li>
+      <li> [[ Disk-related fields | Events-Format#Disk-related-fields ]] </li>
+      <li> [[ Socket-related fields | Events-Format#Socket-related-fields ]] </li>
+    </ul>
+  </details>
+  <details>
+     <summary><a href="Events-Format#Events-Examples">Events Examples </a></summary>
+     <ul>
+       <li> [[ Examples of Socket requests | Events-Format#Examples-of-Socket-requests ]] </li>
+       <li> [[ Examples of Disk requests | Events-Format#Examples-of-Disk-requests ]] </li>
+     </ul>
+  </details>
+</ul>
+</details>
+
+---
