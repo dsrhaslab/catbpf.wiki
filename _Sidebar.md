@@ -28,15 +28,16 @@
 
 
 <details open>
-<summary><a href="Events-Format">Events Format</a></summary>
+<summary><a href="Events-Structs">Events Format</a></summary>
 <ul>
   <details open>
-    <summary><a href="Events-Format#Events-Structs">Events Structs</a></summary>
+    <summary><a href="Events-Structs">Events Structs</a></summary>
     <ul>
-      <li> [[ Events IDs | Events-Format#Events-IDs ]] </li>
-      <li> [[ Common fields | Events-Format#Common-fields ]] </li>
-      <li> [[ Disk-related fields | Events-Format#Disk-related-fields ]] </li>
-      <li> [[ Socket-related fields | Events-Format#Socket-related-fields ]] </li>
+      <li> [[ Events IDs | Events-Structs#Events-IDs ]] </li>
+      <li> [[ Common fields | Events-Structs#Common-fields ]] </li>
+      <li> [[ Disk-related fields | Events-Structs#Disk-related-fields ]] </li>
+      <li> [[ Socket-related fields | Events-Structs#Socket-related-fields ]] </li>
+      <li> [[ Process-related fields | Events-Structs#Process-related-fields ]] </li>
     </ul>
   </details>
   <details open>
