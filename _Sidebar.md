@@ -1,6 +1,6 @@
 ### Contents
 
-<details>
+<details open>
 <summary><a href="home">CatBpf Wiki</a></summary>
 <ul>
 <li> [[ Features | home#Features ]]</li>
@@ -8,7 +8,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary><a href="Getting-Started">Getting Started</a></summary>
 <ul>
 <li> [[ Requirements | Getting-Started#Requirements ]]</li>
@@ -16,7 +16,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary><a href="How-to-use">How to use</a></summary>
 <ul>
 <li> [[ Trace a new process by command | How-to-Use#Trace-a-new-process-by-command ]]</li>
@@ -27,10 +27,10 @@
 </details>
 
 
-<details>
+<details open>
 <summary><a href="Events-Format">Events Format</a></summary>
 <ul>
-  <details>
+  <details open>
     <summary><a href="Events-Format#Events-Structs">Events Structs</a></summary>
     <ul>
       <li> [[ Events IDs | Events-Format#Events-IDs ]] </li>
@@ -39,7 +39,7 @@
       <li> [[ Socket-related fields | Events-Format#Socket-related-fields ]] </li>
     </ul>
   </details>
-  <details>
+  <details open>
      <summary><a href="Events-Format#Events-Examples">Events Examples </a></summary>
      <ul>
        <li> [[ Examples of Socket requests | Events-Format#Examples-of-Socket-requests ]] </li>
