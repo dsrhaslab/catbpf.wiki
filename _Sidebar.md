@@ -1,7 +1,7 @@
 ### Contents
 
 <details open>
-<summary><a href="home">CatBpf Wiki</a></summary>
+<summary>CatBpf Wiki</summary>
 <ul>
 <li> [[ Features | home#Features ]]</li>
 <li> [[ How it works | home#How-it-works ]]</li>
@@ -9,7 +9,7 @@
 </details>
 
 <details open>
-<summary><a href="Getting-Started">Getting Started</a></summary>
+<summary>Getting Started</summary>
 <ul>
 <li> [[ Requirements | Getting-Started#Requirements ]]</li>
 <li> [[ Installation | Getting-Started#Installation ]]</li>
@@ -17,7 +17,7 @@
 </details>
 
 <details open>
-<summary><a href="How-to-use">How to use</a></summary>
+<summary>How to use</summary>
 <ul>
 <li> [[ Trace a new process by command | How-to-Use#Trace-a-new-process-by-command ]]</li>
 <li> [[ Trace a currently running process | How-to-Use#Trace-a-currently-running-process ]]</li>
@@ -28,7 +28,7 @@
 
 
 <details open>
-<summary><a href="Events-Structs">Events Format</a></summary>
+<summary>Events Format</summary>
 <ul>
   <details open>
     <summary><a href="Events-Structs">Events Structs</a></summary>
