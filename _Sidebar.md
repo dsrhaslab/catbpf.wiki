@@ -40,10 +40,10 @@
     </ul>
   </details>
   <details open>
-     <summary><a href="Events-Format#Events-Examples">Events Examples </a></summary>
+     <summary><a href="Events-Examples">Events Examples </a></summary>
      <ul>
-       <li> [[ Examples of Socket requests | Events-Format#Examples-of-Socket-requests ]] </li>
-       <li> [[ Examples of Disk requests | Events-Format#Examples-of-Disk-requests ]] </li>
+       <li> [[ Examples of Socket requests | Events-Examples#Examples-of-Socket-requests ]] </li>
+       <li> [[ Examples of Disk requests | Events-Examples#Examples-of-Disk-requests ]] </li>
      </ul>
   </details>
 </ul>
