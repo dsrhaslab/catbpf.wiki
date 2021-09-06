@@ -1,6 +1,4 @@
-# Usage
-
-## **Trace a new process by command.**
+# **Trace a new process by command.**
 
 To start tracing a new process and the subsequent process tree, we recommend to use this approach.
 
@@ -11,7 +9,7 @@ sudo ./catbpf [options] [command]
 sudo ./catbpf /bin/cp test.txt test_copy.txt
 ```
 
-## **Trace a currently running process.**
+# **Trace a currently running process.**
 
 Sometimes, you want to trace the behavior of an already running process.
 
@@ -22,7 +20,7 @@ sudo ./catbpf [options] --pid [pid]
 sudo ./catbpf  --pid 123
 ```
 
-## **Trace events from specific locations.**
+# **Trace events from specific locations.**
 
 To filter relevant events and collect only disk events from a specific location, we can use the flag `--whitelist`. 
 This option allows passing a file with all the paths that should be considered when filtering the requests.
@@ -39,7 +37,7 @@ The following command will trace the copy of file _test.txt_ to _test_copy.txt_ 
 sudo ./catbpf --whitelist whitelist.txt /bin/cp test.txt test_copy.txt
 ```
 
-## **Trace events and print statistics.**
+# **Trace events and print statistics.**
 
 Using the `--stats` flag, CatBpf will print to the standard output the events statistics.
 
