@@ -3,10 +3,14 @@
 <details open>
 <summary>CatBpf Wiki</summary>
 <ul>
-<li> [[ Features | home#Features ]]</li>
-<li> [[ How it works | home#How-it-works ]]</li>
+  <details open>
+    <summary><a href="home#Welcome-to-CatBpf">Welcome to CatBpf</a></summary>
+    <ul>
+      <li> [[ Features | home#Features ]]</li>
+      <li> [[ How it works | home#How-it-works ]]</li>
+    </ul>
+  </details>
 </ul>
-</details>
 
 <details open>
 <summary>Getting Started</summary>
