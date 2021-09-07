@@ -52,5 +52,3 @@
   </details>
 </ul>
 </details>
-
----
