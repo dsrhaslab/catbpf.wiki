@@ -28,7 +28,7 @@
   </tr>
   <tr>
     <td>data</td>
-    <td>Extra data (e.g., hostname)</td>
+    <td>Extra data (e.g., hostname, comm - command that issued the request)</td>
   </tr>
   <tr>
     <td rowspan="6" align="center">Socket-related<br>Fields</td>
