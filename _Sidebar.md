@@ -35,21 +35,19 @@
 <details open>
 <summary>Events Format</summary>
 <ul>
+  
   <details open>
-    <summary><a href="Events-Structs">Events Structs</a></summary>
+    <summary><a href="https://github.com/dsrhaslab/catbpf/wiki/Events-Format">Format</a></summary>
     <ul>
-      <li> [[ Events IDs | Events-Structs#Events-IDs ]] </li>
-      <li> [[ Common fields | Events-Structs#Common-fields ]] </li>
-      <li> [[ Disk-related fields | Events-Structs#Disk-related-fields ]] </li>
-      <li> [[ Socket-related fields | Events-Structs#Socket-related-fields ]] </li>
-      <li> [[ Process-related fields | Events-Structs#Process-related-fields ]] </li>
+      <li> [[ Events Fields | Events-Format#Events-Fields ]] </li>
+      <li> [[ Events Types | Events-Format#Events-Types ]] </li>
     </ul>
   </details>
   <details open>
-     <summary><a href="Events-Examples">Events Examples </a></summary>
+     <summary><a href="https://github.com/dsrhaslab/catbpf/wiki/Events-Examples">Examples</a></summary>
      <ul>
-       <li> [[ Examples of Socket requests | Events-Examples#Examples-of-Socket-requests ]] </li>
-       <li> [[ Examples of Disk requests | Events-Examples#Examples-of-Disk-requests ]] </li>
+       <li> [[ Socket requests | Events-Examples#Examples-of-Socket-requests ]] </li>
+       <li> [[ Disk requests | Events-Examples#Examples-of-Disk-requests ]] </li>
      </ul>
   </details>
 </ul>
