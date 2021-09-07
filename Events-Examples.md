@@ -1,6 +1,7 @@
 ## Examples of Socket requests
 
-### EventSocketSendRecv (_**connect event**_)
+<details open>
+<summary>Connect event</summary>
 
 ```
 {
@@ -21,8 +22,10 @@
     "socket_type": "TCP"
 }
 ```
+</details>
 
-### EventSocketSendRecv (_**send event**_)
+<details open>
+<summary>Send event</summary>
 
 ```
 {
@@ -58,10 +61,12 @@
     "returned_value": 416
 }
 ```
+</details open>
 
 ## Examples of Disk requests 
 
-### EventDisk (_**open event**_)
+<details open>
+<summary>Open event</summary>
 
 ```
 {
@@ -78,8 +83,10 @@
     "fd": 204
 }
 ```
+</details>
 
-### EventDiskWriteRead (_**write event**_)
+<details open>
+<summary>Write event</summary>
 
 ```
 {
@@ -111,3 +118,4 @@
     "fd": 302,
 }
 ```
+</details>
