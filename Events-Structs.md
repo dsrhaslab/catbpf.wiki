@@ -1,109 +1,215 @@
+## Events fields
 
-## Events IDs
+<table>
+<thead>
+  <tr>
+    <th align="center">Type</th>
+    <th align="center">Field</th>
+    <th align="center">Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="5" align="center">Common Fields<br>(context)</td>
+    <td>timestamp</td>
+    <td>Timestamp of the request</td>
+  </tr>
+  <tr>
+    <td>type</td>
+    <td>Event ID</td>
+  </tr>
+  <tr>
+    <td>thread</td>
+    <td>Thread that issued the request</td>
+  </tr>
+  <tr>
+    <td>pid</td>
+    <td>Process ID of the request</td>
+  </tr>
+  <tr>
+    <td>data</td>
+    <td>Extra data (e.g., hostname)</td>
+  </tr>
+  <tr>
+    <td rowspan="6" align="center">Socket-related<br>Fields</td>
+    <td>socket</td>
+    <td>String identifying the socket</td>
+  </tr>
+  <tr>
+    <td>socket_type</td>
+    <td>Socket type (e.g., TCP, UDP)</td>
+  </tr>
+  <tr>
+    <td>src</td>
+    <td>Source address</td>
+  </tr>
+  <tr>
+    <td>src_port</td>
+    <td>Source port</td>
+  </tr>
+  <tr>
+    <td>dst</td>
+    <td>Destination address</td>
+  </tr>
+  <tr>
+    <td>dst_port</td>
+    <td>Destination port</td>
+  </tr>
+  <tr>
+    <td rowspan="3" align="center">Disk-related<br>Fields</td>
+    <td>filename</td>
+    <td>Path of the file being processed by the request (optional)</td>
+  </tr>
+  <tr>
+    <td>fd</td>
+    <td>Descriptor of the file being processed by the request</td>
+  </tr>
+  <tr>
+    <td>offset</td>
+    <td>Offset (optional)</td>
+  </tr>
+  <tr>
+    <td rowspan="5" align="center">Content-related<br>Fields</td>
+    <td>size</td>
+    <td>Size of data being read/written</td>
+  </tr>
+  <tr>
+    <td>returned_value</td>
+    <td>Return value of the request</td>
+  </tr>
+  <tr>
+    <td>data.msg</td>
+    <td>Request's content (optional - placed inside the data field)</td>
+  </tr>
+  <tr>
+    <td>data.msg_len</td>
+    <td>Request's content size (optional - placed inside the data field)</td>
+  </tr>
+  <tr>
+    <td>data.signature</td>
+    <td>Signature of the request's content (optional - placed inside the data field)</td>
+  </tr>
+</tbody>
+</table>
 
-| Event          | ID | Event          | ID | Event     | ID |
-|----------------|----|----------------|----|-----------|----|
-| PROCESS_CREATE | 1  | SOCKET_SEND    | 8  | DSK_WRITE | 21 |
-| PROCESS_START  | 2  | SOCKET_RECEIVE | 9  | DSK_READ  | 22 |
-| PROCESS_END    | 3  | SOCKET_CONNECT | 11 | DSK_OPEN  | 23 |
-| PROCESS_JOIN   | 4  | SOCKET_ACCEPT  | 12 | DSK_CLOSE | 24 |
 
+## Events types
 
-## Common fields
-### EventContext
-Gathers all the contextual information of a request.
-```
-type EventContext struct {
-	Ktime     uint64 `json:"timestamp"`                       // Timestamp of the request
-	Etype     uint32 `json:"type"`                            // Type of request
-	Thread    string `json:"thread"`                          // Thread that issued the request
-	Tgid      uint32 `json:"pid,omitempty"`                   // Process ID of the request
-	ExtraData `json:"data,omitempty"`                         // Extra data           
-}
-```
-
-### ExtraData 
-Gathers some extra information.
-```
-type ExtraData struct {
-	Host      string   `json:"host,omitempty"`                // Host name
-	Comm      string   `json:"comm,omitempty"`                // Command that issued the request
-	Msg       string   `json:"msg,omitempty"`                 // Request's content (optional)
-	MsgLen    uint64   `json:"msg_len,omitempty"`             // Request's content size (optional)
-	Signature []uint64 `json:"signature,omitempty"`           // Signature of the request's content (optional)
-}
-```
-
-## Disk-related fields
-### FileData 
-Gathers information related to the file being processed by the request.
-```
-type FileData struct {
-	Filename       string `json:"filename,omitempty"`         // Path of the file being proccessed by the request (optional)
-	FileDescriptor uint64 `json:"fd"`                         // Descriptor of the file being proccessed by the request
-	Offset         *int64 `json:"offset,omitempty"`           // Offset (optional)
-}
-```
-
-### EventDisk 
-Representation of a **disk event**, containing the contextual information and the file information.
-```
-type EventDisk struct {
-	EventContext                                        
-	*FileData `json:",omitempty"`
-}
-```
-
-### EventDiskWriteRead
-Representation of a **disk event with content** (_e.g., write and read_).
-```
-type EventDiskWriteRead struct {
-	EventDisk
-	Size           int32 `json:"size"`                        // Size of data being read/written
-	Returned_value int32 `json:"returned_value"`              // Return value of the request
-}
-```
-
-## Socket-related fields
-### SocketData
-Gathers information related to the socket being used by the request.
-```
-type SocketData struct {
-	Socket     string   `json:"socket,omitempty"`.            // String identifying the socket
-	SocketType string   `json:"socket_type"`                  // Socket type (e.g., TCP, UDP)
-	Src        string   `json:"src"`                          // Source address
-	SrcPort    uint16   `json:"src_port"`.                    // Source port
-	Dst        string   `json:"dst"`                          // Destination address
-	DstPort    uint16   `json:"dst_port"`                     // Destination port
-}
-```
-
-### EventSocket
-Representation of a **socket event**, containing the contextual information and the socket information.
-```
-type EventSocket struct {
-	EventContext
-	SocketData
-}
-```
-
-### EventSocketSendRecv
-Representation of a **socket event with content** (_e.g., send and recv_).
-```
-type EventSocketSendRecv struct {
-	EventSocket
-	Size           int32 `json:"size"`                       // Size of data being read/written
-	Returned_value int32 `json:"returned_value,omitempty"`   // Return value of the request
-}
-```
-
-## Process-related fields
-### EventProcess
-Representation of a **process event**, containing the contextual information and, when applicable, the child process ID.
-```
-type EventProcess struct {
-	EventContext
-	Child uint32 `json:"child,omitempty"`                    // Process ID of child process  (optional)
-}
-```
-
+<table>
+<thead>
+  <tr>
+    <th align="center">Type</th>
+    <th align="center">Event</th>
+    <th align="center">ID</th>
+    <th align="center">Common Fields</th>
+    <th align="center">Socket-related Fields</th>
+    <th align="center">Disk-related Fields</th>
+    <th align="center">Process-related Fields</th>
+    <th align="center">Content-related Fields</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="4" align="left" >Process Event</td>
+    <td align="center">create</td>
+    <td align="center">1</td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center">start</td>
+    <td align="center">2</td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center">end</td>
+    <td align="center">3</td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center">join</td>
+    <td align="center">4</td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td rowspan="4" align="left">Socket Event</td>
+    <td align="center">send</td>
+    <td align="center">8</td>
+    <td align="center">&#9745;</td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center">&#9745;</td>
+  </tr>
+  <tr>
+    <td align="center">receive</td>
+    <td align="center">9</td>
+    <td align="center">&#9745;</td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center">&#9745;</td>
+  </tr>
+  <tr>
+    <td align="center">connect</td>
+    <td align="center">11</td>
+    <td align="center">&#9745;</td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center">accept</td>
+    <td align="center">12</td>
+    <td align="center">&#9745;</td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td rowspan="3" align="left">Disk Event</td>
+    <td align="center">write</td>
+    <td align="center">21</td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center">&#9745;</td>
+  </tr>
+  <tr>
+    <td align="center">read</td>
+    <td align="center">22</td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center">&#9745;</td>
+  </tr>
+  <tr>
+    <td align="center">open</td>
+    <td align="center">23</td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center">&#9745;</td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+</tbody>
+</table>
