@@ -69,6 +69,11 @@
     <td>Offset (optional)</td>
   </tr>
   <tr>
+    <td align="center">Process-related<br>Fields</td>
+    <td>child</td>
+    <td>ID of child process</td>
+  </tr>
+  <tr>
     <td rowspan="5" align="center">Content-related<br>Fields</td>
     <td>size</td>
     <td>Size of data being read/written</td>
