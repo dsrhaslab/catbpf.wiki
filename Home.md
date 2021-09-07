@@ -15,7 +15,7 @@ It mainly collects events related to socket connections (_connect, accept, send,
 CatBpf's architecture has two main components: the _collector_ and the _handler_. The _collector_ module runs at the kernel space and uses the eBPF technology to intercept the application's requests. The _handler_ module polls the events (submitted by the _collector_) from a ring buffer and parses and saves them to a file (_CATlog_).
 
 <p align="center">
-  <img width="800" src="https://github.com/taniaesteves/catbpf/blob/119c26288e2f111c6e9bae2277556dc4e88f4b4d/CatBpf-architecture.png?raw=true">
+  <img width="800" src="https://raw.githubusercontent.com/dsrhaslab/catbpf/master/imgs/CatBpf-architecture.png">
 </p>
 
 CatBpf has the option to summarize the contents of the requests' buffers and save only its signatures. This summarization process is done at the SigComp submodule.
