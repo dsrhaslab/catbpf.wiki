@@ -11,6 +11,7 @@
     </ul>
   </details>
 </ul>
+</details>
 
 <details open>
 <summary>Getting Started</summary>
