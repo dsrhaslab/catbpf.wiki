@@ -5,21 +5,45 @@
 
 ```
 {
-    "timestamp": "14438839074645327",
-    "type": "CONNECT",
-    "thread": "cloud125.cluster.lsd.di.uminho.pt.",
-    "pid": 1884449,
+    "timestamp": 705184068071884,
+    "type": 11,
+    "thread": "19429@cloud126.cluster.lsd.di.uminho.pt.",
+    "pid": 19429,
     "data":
     {
-        "host": "cloud125.cluster.lsd.di.uminho.pt.",
-        "comm": "Thread-4"
+        "host": "cloud126.cluster.lsd.di.uminho.pt.",
+        "comm": "wget"
     },
-    "src": "192.168.112.125",
-    "src_port": 41366,
-    "dst": "192.168.112.127",
-    "dst_port": 50010,
-    "socket": "192.168.112.125:41366-192.168.112.127:50010",
-    "socket_type": "TCP"
+    "socket": "192.168.112.126:51551-142.250.200.132:0",
+    "socket_type": "UDP",
+    "src": "192.168.112.126",
+    "src_port": 51551,
+    "dst": "142.250.200.132",
+    "dst_port": 0
+}
+```
+</details>
+
+<details open>
+<summary>Accept event</summary>
+
+```
+{
+    "timestamp": 705587015922134,
+    "type": 12,
+    "thread": "19483@cloud126.cluster.lsd.di.uminho.pt.",
+    "pid": 19483,
+    "data":
+    {
+        "host": "cloud126.cluster.lsd.di.uminho.pt.",
+        "comm": "nc"
+    },
+    "socket": "192.168.112.126:5000-192.168.112.128:49640",
+    "socket_type": "TCP",
+    "src": "192.168.112.128",
+    "src_port": 49640,
+    "dst": "192.168.112.126",
+    "dst_port": 5000
 }
 ```
 </details>
@@ -29,39 +53,78 @@
 
 ```
 {
-    "timestamp": "8046649941381673",
+    "timestamp": 705184083097755,
     "type": 8,
-    "thread": "cloud131.cluster.lsd.di.uminho.pt.",
-    "pid": 1461837,
+    "thread": "19429@cloud126.cluster.lsd.di.uminho.pt.",
+    "pid": 19429,
     "data":
     {
-        "host": "cloud131.cluster.lsd.di.uminho.pt.",
-        "comm": "IPC Parameter S",
+        "host": "cloud126.cluster.lsd.di.uminho.pt.",
+        "comm": "wget",
         "signature":
         [
-            85432844668657536,
-            65494594075098952,
-            9193262858135918,
-            12403491808855448,
-            3642588077183687,
-            139679349391803680,
-            30789402176441980,
-            27477800797214644,
-            15873265147973024,
-            349350383801757
+            83640762789970899,
+            32767833718635469,
+            235865622958638875,
+            93221454205816753,
+            649150210134682200,
+            273834051366865449,
+            361705322521266637,
+            6743855267936223,
+            47206123953505613,
+            106976313654725929
         ]
     },
-    "src": "192.168.112.131",
-    "src_port": 37250,
-    "dst": "192.168.112.120",
-    "dst_port": 54310,
-    "socket": "192.168.112.120:54310-192.168.112.131:37250",
+    "socket": "192.168.112.126:57766-142.250.200.132:80",
     "socket_type": "TCP",
-    "size": 416,
-    "returned_value": 416
+    "src": "192.168.112.126",
+    "src_port": 57766,
+    "dst": "142.250.200.132",
+    "dst_port": 80,
+    "size": 141,
+    "returned_value": 141
 }
 ```
 </details open>
+
+<details open>
+<summary>Receive event</summary>
+
+```
+{
+    "timestamp": 705184297817372,
+    "type": 9,
+    "thread": "19429@cloud126.cluster.lsd.di.uminho.pt.",
+    "pid": 19429,
+    "data":
+    {
+        "host": "cloud126.cluster.lsd.di.uminho.pt.",
+        "comm": "wget",
+        "signature":
+        [
+            1505587874603007,
+            32767833718635469,
+            7775228144872124,
+            73915125077717033,
+            3230051362351150,
+            2933312068830409,
+            3480283675084977,
+            33946053135986045,
+            55208729764689637,
+            14215841198982029
+        ]
+    },
+    "socket": "192.168.112.126:57766-142.250.200.132:80",
+    "socket_type": "TCP",
+    "src": "142.250.200.132",
+    "src_port": 80,
+    "dst": "192.168.112.126",
+    "dst_port": 57766,
+    "size": 511,
+    "returned_value": 511
+}
+```
+</details>
 
 ## Examples of Disk requests 
 
@@ -70,17 +133,17 @@
 
 ```
 {
-    "timestamp": "14438839006328994",
+    "timestamp": 705184298045300,
     "type": 23,
-    "thread": "cloud125.cluster.lsd.di.uminho.pt.",
-    "pid": 1884449,
+    "thread": "19429@cloud126.cluster.lsd.di.uminho.pt.",
+    "pid": 19429,
     "data":
     {
-        "host": "cloud125.cluster.lsd.di.uminho.pt.",
-        "comm": "java"
+        "host": "cloud126.cluster.lsd.di.uminho.pt.",
+        "comm": "wget"
     },
-    "filename": "/home/gsd/tania/random4KB.txt",
-    "fd": 204
+    "filename": "/tmp/index.html",
+    "fd": 4
 }
 ```
 </details>
@@ -90,32 +153,68 @@
 
 ```
 {
-    "timestamp": "11588993250872344",
+    "timestamp": 705184298167200,
     "type": 21,
-    "thread": "cloud127.cluster.lsd.di.uminho.pt.",
-    "pid": 1811419,
+    "thread": "19429@cloud126.cluster.lsd.di.uminho.pt.",
+    "pid": 19429,
     "data":
     {
-        "host": "cloud127.cluster.lsd.di.uminho.pt.",
-        "comm": "DataXceiver for",
+        "host": "cloud126.cluster.lsd.di.uminho.pt.",
+        "comm": "wget",
         "signature":
         [
-            3283915838283013,
-            44647331546690224,
-            13085417917446312,
-            11976407148143112,
-            24389953056576416,
-            2546633300828169,
-            7414187064169786,
-            16175184604131320,
-            1045806829125500,
-            5614022032785201
+            18410717155939126,
+            20198927875931721,
+            3267581466686659,
+            24798225990174159,
+            2565809113011711,
+            2448090329529953,
+            8937478008764,
+            1078671517962657,
+            4064212288180729,
+            8786778262218309
         ]
     },
+    "filename": "/tmp/index.html",
+    "fd": 4,
     "size": 4096,
-    "returned_value": 4096,
-    "filename": "/local/hadoop_store/hdfs/datanode/current/BP-765895417-192.168.112.120-1608308385567/current/rbw/blk_1073741825",
-    "fd": 302,
+    "returned_value": 4096
+}
+```
+</details>
+
+<details open>
+<summary>Read event</summary>
+
+```
+{
+    "timestamp": 705184058246993,
+    "type": 22,
+    "thread": "19429@cloud126.cluster.lsd.di.uminho.pt.",
+    "pid": 19429,
+    "data":
+    {
+        "host": "cloud126.cluster.lsd.di.uminho.pt.",
+        "comm": "wget",
+        "signature":
+        [
+            13817741987825665,
+            1376132087227077081,
+            23187736286598113,
+            18072898553114985,
+            49441849050083857,
+            260578758843784529,
+            87660654735981886,
+            769561081648288807,
+            38422213942990134,
+            56414267717938501
+        ]
+    },
+    "filename": "/usr/lib/x86_64-linux-gnu/libc-2.31.so",
+    "fd": 3,
+    "offset": 64,
+    "size": 784,
+    "returned_value": 784
 }
 ```
 </details>
