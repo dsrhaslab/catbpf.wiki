@@ -128,7 +128,7 @@ Example of a `receive` (ID = 9) event issued by command `nc` on host `cloud126.c
 <details open>
 <summary>Open event</summary>
 
-Example of a `open` (ID = 23) event issued by command `wget` on host `cloud126.cluster.lsd.di.uminho.pt.`. The request openned a file with the descriptor `3` and path `/usr/lib/x86_64-linux-gnu/libc-2.31.so`.
+Example of a `open` (ID = 23) event issued by command `wget` on host `cloud126.cluster.lsd.di.uminho.pt.`. The request openned a file with the descriptor `4` and path `/tmp/index.html`.
 
 ```
 {
