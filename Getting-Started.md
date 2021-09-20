@@ -1,7 +1,7 @@
 # Requirements
 
-* Kernel 5.4+
-* Go 1.14+
+* Kernel 5.4
+* Go 1.14
 * [BCC tools](https://github.com/iovisor/bcc.git) (#e41f7a3)
 
 # Installation
